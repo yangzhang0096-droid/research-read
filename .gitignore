@@ -1,9 +1,7 @@
 data/inbox/*
 data/markdown/*
-data/summaries/*
 !data/inbox/.gitkeep
 !data/markdown/.gitkeep
-!data/summaries/.gitkeep
 
 __pycache__/
 *.pyc
